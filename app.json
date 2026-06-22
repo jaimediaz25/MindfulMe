@@ -20,10 +20,19 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.joeeel10.MindfulMe"
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "773fa0ca-d6ab-40df-a7db-14a194336f95"
+      }
+    },
+    "plugins": [
+      "expo-font"
+    ]
   }
 }
